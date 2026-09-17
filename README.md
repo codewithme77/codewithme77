@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Kirti 👋</h1>
 
 <p align="center">
-  <b>AI & enterprise product leader. Operator. Product builder. Senior Product Manager @ Maersk, ex-Jio & HPE.</b><br/>
+  <b>AI & enterprise product leader. Operator. Product builder. Principal Product Manager @ Maersk, ex-Jio & HPE.</b><br/>
   I build 0→1 platforms, scale AI-enabled workflows, and turn complex enterprise problems into measurable revenue, adoption and efficiency.
 </p>
 
@@ -17,7 +17,7 @@
 
 ### 🧭 What I'm doing right now
 
-- **Senior Product Manager @ Maersk** — leading enterprise AI CRM/CX, Order-to-Cash and workflow transformation
+- **Principal Product Manager @ Maersk** — leading enterprise AI CRM/CX, Order-to-Cash and workflow transformation
 - **Shipping practical product builds** — Job Match Engine and SmashLab 05
 - **Deepening AI product practice** — evaluation systems, agentic workflows and responsible adoption
 
@@ -38,7 +38,7 @@
 
 ### 🤝 I'm open to
 
-- **Leading** — senior product and AI platform mandates with measurable commercial outcomes
+- **Leading** — Principal product and AI platform mandates with measurable commercial outcomes
 - **Building** — enterprise AI, workflow automation, platform products and B2B SaaS
 - **Collaborating** — with teams turning complex customer and operating problems into scalable products
 - **Sharing** — practical lessons from 0→1, AI adoption, monetization and enterprise transformation
